@@ -85,4 +85,6 @@
     <string name="pref_themed_icons_summary">Follow themed icons used on home screen</string>
     <string name="themed_icons_disabled_summary">Themed icons are turned off in Wallpaper &amp; style</string>
 
+    <!-- Memory info -->
+    <string name="meminfo_text">%1$s Available | %2$s Total</string>
 </resources>
