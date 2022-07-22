@@ -908,4 +908,11 @@ public final class Utilities {
             System.exit(0);
         }, WAIT_BEFORE_RESTART);
     }
+
+    public static final String KEY_RECENTS_MEMINFO = "pref_recents_meminfo";
+
+    public static boolean isShowMeminfo(Context context) {
+        SharedPreferences prefs = LauncherPrefs.getPrefs(context.getApplicationContext());
+        return prefs.getBoolean(KEY_RECENTS_MEMINFO, false);
+    }
 }
